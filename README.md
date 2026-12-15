@@ -1,16 +1,57 @@
-## Hi there 👋
+# Yeray Fernández
 
-<!--
-**yerayfdzp/yerayfdzp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Industrial Electronics & Automation Engineering student · AI for Predictive Maintenance & Anomaly Detection**
 
-Here are some ideas to get you started:
+I'm studying Industrial Electronics and Automation Engineering at the University of Valladolid (Spain). What I like most is using machine learning to catch machine failures before they happen: predictive maintenance, anomaly detection and condition monitoring.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Outside class I run a small automation lab at home, where AI agents (Claude Code, Codex) handle backups, monitoring and a home server for me. Most of my hands-on practice comes from there.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yerayfdzp)
+[![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/yerayfdzp)
+
+---
+
+## Featured Projects
+
+### Predictive Maintenance with ML
+Failure prediction on the AI4I 2020 industrial dataset, comparing Decision Tree, SVM and MLP classifiers. → [predictive-maintenance-ml](https://github.com/yerayfdzp/predictive-maintenance-ml)
+
+### Anomaly Detection with Clustering
+Unsupervised anomaly detection on industrial sensor data with K-Means, DBSCAN and GMM. K-Means reached an F1 of 0.79 on the anomalies, with 93% precision. → [anomaly-detection-clustering](https://github.com/yerayfdzp/anomaly-detection-clustering)
+
+### Home Automation Lab (private)
+A daily supervisor that runs about 170 checks over my backups, scheduled tasks and AI tools, fixes what it's allowed to and only alerts me when something needs me. Several AI agents share the same rules and leave each other messages.
+
+### Traktor MCP (side project)
+Unofficial MCP server that lets an AI agent edit cues, beat grids and playlists in Traktor Pro 4. → [traktor-mcp](https://github.com/yerayfdzp/traktor-mcp)
+
+---
+
+## Languages
+
+Spanish (native) · English (C1)
+
+## Tech Stack
+
+**AI / ML**
+![Python](https://img.shields.io/badge/Python-000000?style=flat&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-000000?style=flat&logo=scikitlearn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-000000?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-000000?style=flat&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-000000?style=flat&logo=jupyter&logoColor=white)
+
+**Industrial & Robotics**
+![ABB RobotStudio](https://img.shields.io/badge/ABB_RobotStudio_(RAPID)-000000?style=flat)
+![MATLAB](https://img.shields.io/badge/MATLAB-000000?style=flat)
+
+**Systems & Tools**
+![C](https://img.shields.io/badge/C-000000?style=flat&logo=c&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-000000?style=flat&logo=linux&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-000000?style=flat&logo=powershell&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-000000?style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-000000?style=flat&logo=git&logoColor=white)
+
+**AI Agents**
+![Claude Code](https://img.shields.io/badge/Claude_Code-000000?style=flat&logo=claude&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-000000?style=flat&logo=openai&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat)
