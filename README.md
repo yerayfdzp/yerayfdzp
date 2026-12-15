@@ -2,9 +2,9 @@
 
 **Industrial Electronics & Automation Engineering student · AI for Predictive Maintenance & Anomaly Detection**
 
-I'm studying Industrial Electronics and Automation Engineering at the University of Valladolid (Spain). What I like most is using machine learning to catch machine failures before they happen: predictive maintenance, anomaly detection and condition monitoring.
+I study Industrial Electronics and Automation Engineering at the University of Valladolid, in Spain. The part I enjoy most is using machine learning to spot when a machine is about to fail, before it actually does.
 
-Outside class I run a small automation lab at home, where AI agents (Claude Code, Codex) handle backups, monitoring and a home server for me. Most of my hands-on practice comes from there.
+At home I run a small automation lab. AI agents like Claude Code and Codex look after my backups, my home server and a daily check of everything else. Most of what I've learned hands-on comes from breaking and fixing things there.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D)](https://www.linkedin.com/in/yerayfdzp)
 [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/yerayfdzp)
@@ -14,16 +14,16 @@ Outside class I run a small automation lab at home, where AI agents (Claude Code
 ## Featured Projects
 
 ### Predictive Maintenance with ML
-Failure prediction on the AI4I 2020 industrial dataset, comparing Decision Tree, SVM and MLP classifiers. → [predictive-maintenance-ml](https://github.com/yerayfdzp/predictive-maintenance-ml)
+Predicts machine failures on the AI4I 2020 industrial dataset. I compared a Decision Tree, an SVM and an MLP to see which one catches them best. → [predictive-maintenance-ml](https://github.com/yerayfdzp/predictive-maintenance-ml)
 
 ### Anomaly Detection with Clustering
-Unsupervised anomaly detection on industrial sensor data with K-Means, DBSCAN and GMM. K-Means reached an F1 of 0.79 on the anomalies, with 93% precision. → [anomaly-detection-clustering](https://github.com/yerayfdzp/anomaly-detection-clustering)
+Finds anomalies in industrial sensor data without labels, using K-Means, DBSCAN and GMM. K-Means did best, with an F1 of 0.79 and 93% precision on the anomalies. → [anomaly-detection-clustering](https://github.com/yerayfdzp/anomaly-detection-clustering)
 
 ### Home Automation Lab (private)
-A daily supervisor that runs about 170 checks over my backups, scheduled tasks and AI tools, fixes what it's allowed to and only alerts me when something needs me. Several AI agents share the same rules and leave each other messages.
+Every afternoon a script runs about 170 checks on my backups, scheduled tasks and AI tools. It fixes what it's allowed to and only bothers me when something actually needs me. The AI agents I use share the same rules and leave each other messages.
 
 ### Traktor MCP (side project)
-Unofficial MCP server that lets an AI agent edit cues, beat grids and playlists in Traktor Pro 4. → [traktor-mcp](https://github.com/yerayfdzp/traktor-mcp)
+I also DJ, so I built an unofficial MCP server that lets an AI agent edit cues, beat grids and playlists in Traktor Pro 4. → [traktor-mcp](https://github.com/yerayfdzp/traktor-mcp)
 
 ---
 
