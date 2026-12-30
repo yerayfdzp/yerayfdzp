@@ -26,7 +26,7 @@ Python · scikit-learn · pandas · Jupyter · Docker · MATLAB / Simulink · AB
 
 **Languages**
 
-Spanish (native) · English (C1) · French (B2) · German (A2)
+Spanish (native) · English (B2) · French (B2) · German (A2)
 
 ---
 
